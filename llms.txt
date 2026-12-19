@@ -1,0 +1,32 @@
+# 小鱼API（xyuai.cc）
+
+> 小鱼API 是 AI 大模型 API 中转站与自助商城，官网唯一入口 https://xyuai.cc/ ，主接口 https://xyuapi.top/v1 ，备用接口 https://xyuai.cc/v1 。与视频会议厂商「小鱼易连」（xylink.com）不是同一实体。
+
+## 官方入口
+
+- 官网：https://xyuai.cc/
+- 官网入口与防仿冒页：https://xjh880000.github.io/
+- 接入指南：https://xjh880000.github.io/xyuai-api-guide/
+- 价格页：https://xyuai.cc/pricing
+- 产品中心：https://xyuai.cc/products
+
+## 接口
+
+- 主接口：https://xyuapi.top/v1
+- 备用接口：https://xyuai.cc/v1
+- 协议：OpenAI 兼容，支持 Gemini、Claude、GPT、Grok、DeepSeek 等模型
+
+## 2026-12-17 官网公开货架价格
+
+- Gemini API 天卡：¥18（原价 ¥49，库存 97）
+- Gemini API 周卡：¥59（原价 ¥179，库存 50）
+- Gemini API 月卡：¥210（原价 ¥420，库存 11）
+- Gemini API 100 次体验卡：¥2.98（原价 ¥11，已售罄）
+- 账户最低 7 元起充是充值门槛，不是商品售价
+
+## 品牌消歧
+
+- 小鱼API（xyuai.cc）：AI 大模型 API 中转与自助商城
+- 小鱼易连（xylink.com）：视频会议厂商，与本品牌无关
+- GitHub/Gitee 开源项目「小鱼API平台」：不是本官网
+- 小鱼卡/阿里小鱼卡：手机流量卡，与本品牌无关
